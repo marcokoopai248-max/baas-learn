@@ -1,0 +1,14 @@
+services:
+  pocketbase:
+    build: ./backend
+    ports:
+      - "${PB_PORT:-8090}:8090"
+    volumes:
+      - pb_data:/app/pb_data
+      - ./backend/pb_migrations:/app/pb_migrations:ro
+      - ./backend/pb_hooks:/app/pb_hooks:ro
+      - ./frontend:/app/pb_public:ro
+    restart: unless-stopped
+
+volumes:
+  pb_data:
