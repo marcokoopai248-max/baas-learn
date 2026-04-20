@@ -1,0 +1,69 @@
+.auth-card {
+    max-width: 480px;
+    margin: 2rem auto;
+}
+
+.error-msg {
+    color: var(--pico-del-color);
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: var(--pico-border-radius);
+    background: color-mix(in srgb, var(--pico-del-color) 10%, transparent);
+}
+
+.note-form-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.note-form-actions button {
+    width: auto;
+}
+
+.note-card {
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+    border: 1px solid var(--pico-muted-border-color);
+    border-radius: var(--pico-border-radius);
+    background: var(--pico-card-background-color);
+}
+
+.note-card h4 {
+    margin-bottom: 0.5rem;
+}
+
+.note-card p {
+    color: var(--pico-muted-color);
+    white-space: pre-wrap;
+    margin-bottom: 0.75rem;
+}
+
+.note-card .note-meta {
+    font-size: 0.85rem;
+    color: var(--pico-muted-color);
+    margin-bottom: 0.5rem;
+}
+
+.note-card .note-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.note-card .note-actions button {
+    padding: 0.25rem 0.75rem;
+    font-size: 0.85rem;
+    width: auto;
+    margin-bottom: 0;
+}
+
+#notes-count {
+    color: var(--pico-muted-color);
+    font-weight: normal;
+}
+
+footer {
+    margin-top: 3rem;
+    text-align: center;
+    padding: 1rem 0;
+    border-top: 1px solid var(--pico-muted-border-color);
+}

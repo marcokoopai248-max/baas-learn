@@ -1,0 +1,17 @@
+# PocketBase
+backend/pb_data/
+backend/pocketbase
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Dependencies (just in case)
+node_modules/
